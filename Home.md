@@ -6,6 +6,6 @@ Homepage
 ![homepage](http://i67.tinypic.com/20sizo6.png)
 
 Shopping Cart
-![shopping cart](http://http://i67.tinypic.com/fbdezc.png)
+![shopping cart](http://i67.tinypic.com/fbdezc.png)
 
 
